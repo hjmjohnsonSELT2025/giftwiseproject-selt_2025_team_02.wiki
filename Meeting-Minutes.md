@@ -1,5 +1,5 @@
 # Meeting Minutes
-## Meeting 1 - 11/4/2025
-### Attended By:
+## 2025-11-04 In Person Meeting
+### Attended By: Ella, Sara, Nancy, Brandon, Josh
 * Items Discussed
 * ....
