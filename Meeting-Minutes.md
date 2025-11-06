@@ -9,14 +9,10 @@ Set up meeting for 11/6/2025.
 Actionable items is to keep thinking of features
 
 # 2025-11-06 In Person Meeting
-## Attendance
-- Josh
-- Sarah
-- Nancy
-- Brandon
-- Ella
+## Attended by Brandon, Ella, Josh, Nancy, Sara
+
 ## Meeting Agenda 
-- User Stories for Iteration 1 (1/3 of use cases identified during project kickoff
+- User Stories for Iteration 1 (1/3 of use cases identified during project kickoff)
 - Develop lo-fi user interface sketches
 - Discuss division of work for diagrams
 - Discuss division of work for cucumber tests
