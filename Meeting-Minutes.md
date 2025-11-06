@@ -7,3 +7,7 @@
 
 Set up meeting for 11/6/2025. 
 Actionable items is to keep thinking of features
+
+# 2025-11-06 In Person Meeting
+## Attended by
+* Discussed ...
