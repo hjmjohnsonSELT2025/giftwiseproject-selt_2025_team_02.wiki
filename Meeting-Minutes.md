@@ -1,4 +1,4 @@
-### 2025-11-04 In Person Meeting
+# 2025-11-04 In Person Meeting
 ## Attended by Brandon, Ella, Josh, Nancy, Sara
 * Discussed initial plans for project
  * Talked about endless stream of questions you can answer about a person you want to add using AI
