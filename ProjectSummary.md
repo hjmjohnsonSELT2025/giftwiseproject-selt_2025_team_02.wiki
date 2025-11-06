@@ -1,5 +1,3 @@
-This should be only a few paragraphs and less than a page of text (it may extend to more than a page if	figures are	
-included). Optionally, feel free to provide a single lo-fi mockup of the main feature.
 
 Login page -> Dashboard {
 Quick event view (closest event to today)  
