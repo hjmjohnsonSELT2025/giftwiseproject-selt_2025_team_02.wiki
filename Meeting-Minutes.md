@@ -5,7 +5,7 @@
  * Authenticate user by email
  * Add budget for certain events such as Christmas, Hannukah, Birthdays
 
-Next meeting is 11/6/2025. 
+Next meeting is 11/6/2025   
 Actionable items: keep thinking of features
 
 # 2025-11-06 In Person Meeting
@@ -14,6 +14,6 @@ Actionable items: keep thinking of features
 * Discussed initial division of work
 * Set up shared doc to begin User Stories
 
-Next meeting is 11/11/2025
+Next meeting is 11/11/2025  
 Actionable items: meet with TA, finish User Stories
 
