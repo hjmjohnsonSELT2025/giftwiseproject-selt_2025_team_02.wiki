@@ -5,16 +5,15 @@
  * Authenticate user by email
  * Add budget for certain events such as Christmas, Hannukah, Birthdays
 
-Set up meeting for 11/6/2025. 
-Actionable items is to keep thinking of features
+Next meeting is 11/6/2025. 
+Actionable items: keep thinking of features
 
 # 2025-11-06 In Person Meeting
 ## Attended by Brandon, Ella, Josh, Nancy, Sara
+* Developed lo-fi user interface sketches
+* Discussed initial division of work
+* Set up shared doc to begin User Stories
 
-## Meeting Agenda 
-- User Stories for Iteration 1 (1/3 of use cases identified during project kickoff)
-- Develop lo-fi user interface sketches
-- Discuss division of work for diagrams
-- Discuss division of work for cucumber tests
-## Meeting
+Next meeting is 11/11/2025
+Actionable items: meet with TA, finish User Stories
 
