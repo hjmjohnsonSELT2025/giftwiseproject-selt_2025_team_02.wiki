@@ -22,5 +22,6 @@ Actionable items: meet with TA, finish User Stories
 * Discussed design of apps given the user stories we have written
   * Events should not be first class
   * We should focus on gift-giving
+* Addressed database-level concerns/design
 
 
