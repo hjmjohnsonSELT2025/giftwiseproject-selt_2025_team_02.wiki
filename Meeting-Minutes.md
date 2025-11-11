@@ -17,3 +17,7 @@ Actionable items: keep thinking of features
 Next meeting is 11/11/2025  
 Actionable items: meet with TA, finish User Stories
 
+# 20215-11-11 In Person Meeting
+## Attended by Nancy, Brandon, Josh, Sara (Ella had unexpected travel delays)
+* 
+
