@@ -19,5 +19,8 @@ Actionable items: meet with TA, finish User Stories
 
 # 20215-11-11 In Person Meeting
 ## Attended by Nancy, Brandon, Josh, Sara (Ella had unexpected travel delays)
-* 
+* Discussed design of apps given the user stories we have written
+  * Events should not be first class
+  * We should focus on gift-giving
+
 
