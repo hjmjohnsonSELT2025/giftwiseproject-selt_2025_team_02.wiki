@@ -23,5 +23,7 @@ Actionable items: meet with TA, finish User Stories
   * Events should not be first class
   * We should focus on gift-giving
 * Addressed database-level concerns/design
+* Assigned user stories
+
 
 
