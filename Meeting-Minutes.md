@@ -24,6 +24,7 @@ Actionable items: meet with TA, finish User Stories
   * We should focus on gift-giving
 * Addressed database-level concerns/design
 * Assigned user stories
-
+Next meeting is 11/13/2025
+Actionable items: Get some code written that address the user stories we designed before next meeting, get the rails set up merged to main 
 
 
