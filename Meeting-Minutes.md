@@ -17,7 +17,7 @@ Actionable items: keep thinking of features
 Next meeting is 11/11/2025  
 Actionable items: meet with TA, finish User Stories
 
-# 20215-11-11 In Person Meeting
+# 2025-11-11 In Person Meeting
 ## Attended by Nancy, Brandon, Josh, Sara (Ella had unexpected travel delays)
 * Discussed design of apps given the user stories we have written
   * Events should not be first class
@@ -26,5 +26,11 @@ Actionable items: meet with TA, finish User Stories
 * Assigned user stories
 Next meeting is 11/13/2025
 Actionable items: Get some code written that address the user stories we designed before next meeting, get the rails set up merged to main 
+
+# 2025-11-13 In Person Meeting
+## Attended by Brandon, Ella, Josh, Nancy, Sara
+* Discussed ...
+Next meeting is 11/18/2025
+Actionable items:
 
 
