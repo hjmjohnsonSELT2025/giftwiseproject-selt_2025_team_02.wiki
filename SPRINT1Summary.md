@@ -1,1 +1,1 @@
-## Summary of Sprint 1
+### Summary of Sprint 1
