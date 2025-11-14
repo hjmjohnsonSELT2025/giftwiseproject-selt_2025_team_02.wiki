@@ -28,9 +28,13 @@ Next meeting is 11/13/2025
 Actionable items: Get some code written that address the user stories we designed before next meeting, get the rails set up merged to main 
 
 # 2025-11-13 In Person Meeting
-## Attended by Brandon, Ella, Josh, Nancy, Sara
-* Discussed ...
+## Attended by Ella, Josh, Nancy, Sara
+* Continued discussing database tables and how they relate to each other. Have a working draft in the Project Summary
+  * Made it clear who is doing what feature. 
+  * Nancy and Josh are going to work on implementing the adding Gift and adding Wishlist features
+  * Sara is going to implement Cucumber acceptance tests
+  * Ella will implement Gift Recipient/ Gift Giver with the help of Sara
 Next meeting is 11/18/2025
-Actionable items:
+
 
 
