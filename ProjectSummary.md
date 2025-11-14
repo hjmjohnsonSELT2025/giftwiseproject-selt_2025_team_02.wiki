@@ -3,4 +3,4 @@ Gift Wise is a web-based application that helps users plan and manage gift-givin
 
 The homepage features a planning dashboard with a calendar of upcoming events, a "Gift Watch" for upcoming suggestions, a budget overview, and prompts to refine recipients profile. The Gift Wise page offers search and filters to quickly start planning for any event or recipient. Event pages show a countdown to the event, event details and gift statuses while recipient pages show suggested ideas, items purchased, and their wish list. Overall, Gift Wise provides users with a reliable system for planning out thoughtful gifts.
 ![Untitled Whiteboard-1](https://github.com/user-attachments/assets/c889466f-5f62-4e2e-ace4-1e033ff0fa23)
-![IMG_0027](https://github.com/user-attachments/assets/364e769b-2c5c-46a5-a743-ca4c82382f72)
+
