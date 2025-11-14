@@ -8,4 +8,4 @@
 ### Problems and Actions
 We encountered...
 ### Diagram for tables
-![Image (1)](https://github.com/user-attachments/assets/a1cfc591-0cf9-45fb-b5db-06ca3e6502e3)
+![IMG_0038](https://github.com/user-attachments/assets/cc00e96c-2bc4-4883-b168-d09e0f0be9da)
