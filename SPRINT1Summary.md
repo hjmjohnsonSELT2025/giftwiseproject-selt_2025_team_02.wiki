@@ -13,6 +13,8 @@
 We encountered...
   * many iterations of the linter
   * Had difficulties and questions when discussing our table diagrams and how we are going to organize our data
+  * Issue with designing the associations between database tables, particularly for the chain from user -> gift-recipient -> giftlist ->gifts
+
 Actions...
   * Shared our problems with the code with the team during stand up after class and the team gave great ideas to solve the linter problems
 ### Diagram for tables
