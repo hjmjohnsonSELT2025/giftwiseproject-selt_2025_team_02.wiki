@@ -4,5 +4,5 @@
 Below you will find a summary of our project design: (1) the meeting minutes are a record of things discussed at our weekly meetings, (2) the project summary contains an overall summary and goal for this application, (3) the sprint 1 summary explains our groups progress during the first sprint.  
 * [Meeting Minutes](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Meeting-Minutes)
 * [Project Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/ProjectSummary)
-* [Sprint 1 Summary] (https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Sprint1Summary)
+* [Sprint 1 Summary] (https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Sprint-1-Summary)
 
