@@ -1,11 +1,17 @@
 ### Summary of Sprint 1
-* In this iteration, our goal was to implement features add gift, add Wishlist, and add gift recipient.
+* In this iteration, our goal was to implement features user login, session management, add gift, add Wishlist, and add gift recipient.
   * Did we complete these features?
+    * Most: login, session management, add gift, add gift recipient
 * We also wanted to implement Cucumber acceptance tests and step definitions
   * Did we implement BDD?
+    * Partially:
+        * Log in (happy + sad paths), Add new recipient (happy + sad paths), Edit existing recipient (happy + sad paths), View recipient details (happy + sad paths), Delete recipient (happy + sad paths)
 ### Lo-Fi example of features
 ![Image (1)](https://github.com/user-attachments/assets/7979afa2-f049-4847-91ce-cdea63c05d0e)
 ### Problems and Actions
 We encountered...
+  * many iterations of the linter
 ### Diagram for tables
 ![IMG_0038](https://github.com/user-attachments/assets/cc00e96c-2bc4-4883-b168-d09e0f0be9da)
+### Lofi User login and session flow
+![user_login_session_lofi](https://github.com/user-attachments/assets/b47b5487-6e27-4203-af1b-426f8eff3664)
