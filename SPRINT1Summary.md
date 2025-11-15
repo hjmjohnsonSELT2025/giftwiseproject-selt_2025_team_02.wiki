@@ -14,7 +14,7 @@ We encountered...
   * many iterations of the linter
   * Had difficulties and questions when discussing our table diagrams and how we are going to organize our data
 Actions...
-  * Shared our problems with the code with the team during stand up after class
+  * Shared our problems with the code with the team during stand up after class and the team gave great ideas to solve the linter problems
 ### Diagram for tables
 ![IMG_0038](https://github.com/user-attachments/assets/cc00e96c-2bc4-4883-b168-d09e0f0be9da)
 ### Lofi User login and session flow
