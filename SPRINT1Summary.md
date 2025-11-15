@@ -6,11 +6,13 @@
   * Did we implement BDD?
     * Partially:
         * Log in (happy + sad paths), Add new recipient (happy + sad paths), Edit existing recipient (happy + sad paths), View recipient details (happy + sad paths), Delete recipient (happy + sad paths)
+        * Add gift (happy and sad path), view details for an existing gift, and cancel creating a new gift
 ### Lo-Fi example of features
 ![Image (1)](https://github.com/user-attachments/assets/7979afa2-f049-4847-91ce-cdea63c05d0e)
 ### Problems and Actions
 We encountered...
   * many iterations of the linter
+  * Had difficulties and questions when discussing our table diagrams and how we are going to organize our data
 ### Diagram for tables
 ![IMG_0038](https://github.com/user-attachments/assets/cc00e96c-2bc4-4883-b168-d09e0f0be9da)
 ### Lofi User login and session flow
