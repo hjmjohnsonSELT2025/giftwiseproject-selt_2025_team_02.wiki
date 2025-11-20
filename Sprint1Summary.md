@@ -1,12 +1,28 @@
+# Sprint 1 Summary
+
 ### Summary of Sprint 1
-* In this iteration, our goal was to implement features user login, session management, add gift, add Wishlist, and add gift recipient.
-  * Did we complete these features?
-    * Most: login, session management, add gift, add gift recipient
-* We also wanted to implement Cucumber acceptance tests and step definitions
-  * Did we implement BDD?
-    * Partially:
-        * Log in (happy + sad paths), Add new recipient (happy + sad paths), Edit existing recipient (happy + sad paths), View recipient details (happy + sad paths), Delete recipient (happy + sad paths)
-        * Add gift (happy and sad path), view details for an existing gift, and cancel creating a new gift
+In this iteration, our goal was to implement the following features:
+* User login
+* Session management
+* Add gift
+* Add Wishlist
+* Add gift recipient.
+
+**Did we complete these features?**
+* Most: login, session management, add gift, add gift recipient
+
+We also wanted to implement Cucumber acceptance tests and step definitions  
+
+**Did we implement BDD?**
+* Partially:
+   * Log in (happy + sad paths)
+   * Add new recipient (happy + sad paths)
+   * Edit existing recipient (happy + sad paths)
+   * View recipient details (happy + sad paths)
+   * Delete recipient (happy + sad paths)
+   * Add gift (happy and sad path)
+   * View details for an existing gift
+   * Cancel creating a new gift
 ### Lo-Fi example of features
 ![Image (1)](https://github.com/user-attachments/assets/7979afa2-f049-4847-91ce-cdea63c05d0e)
 ### Problems and Actions
