@@ -48,7 +48,7 @@ Next meeting is 11/20/2025
 ## Attended by Ella, Josh, Nancy, Brandon, and Sara
 * Discussed new commit and pr formats
 * Discussed workload for break
-* Talked about adding in PR templates
+* Talked about adding in PR templates  
 Next meeting is 11/25/2025 
 
 
