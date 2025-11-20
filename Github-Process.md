@@ -15,6 +15,7 @@ Branch naming should be as follows:
 ## Commit Messages
 Team members should practice making commits often when parts of the code are changed, so they are able to revert changes if needed. Team members should also make sure commit messages are clean and simple and explain what was changed.  
 Commit messages should be as follows:  
+
 **type(scope): short summary**
 * type: (what kind of change) 
    * feature, test, bugfix, style, refactor
@@ -23,11 +24,15 @@ Commit messages should be as follows:
 ## Pull Requests
 All merges with the main branch should be done through pull requests. When a team member has finished the branch they are working on and the application successfully runs and passes all tests they should create a new pull request. All other team members should review and comment on this pull request to determine if it should be merged into the main branch.  
 Pull request should be as follows:  
+
 **type: change title** (Title)  
 Short summary of changes that were made and why(Description) 
-* Short bulleted list of changes for team members to be aware of(Changes) 
+* Short bulleted list of changes for team members to be aware of(Changes)   
+
+
 An example of this could be:  
-**feat: added log-in**
+
+**feat: added log-in**  
 Log-in feature added to application with username, password, and submit button. This feature allows users already present in the system to log in by entering their username and password into the dedicated fields and then hitting the submit button. Once logged in users will be brought to the home page of the application.
 * Added login.html page
 * Added username and password text fields
