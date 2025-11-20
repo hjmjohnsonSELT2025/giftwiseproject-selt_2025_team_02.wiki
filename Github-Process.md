@@ -20,4 +20,12 @@ Commit messages should be as follows:
    * feature, test, bugfix, style, refactor
 * scope: (where was the change made)
    * application.rb, user_controller.rb, etc.
+## Pull Requests
+All merges with the main branch should be done through pull requests. When a team member has finished the branch they are working on and the application successfully runs and passes all tests they should create a new pull request. All other team members should review and comment on this pull request to determine if it should be merged into the main branch.  
+Pull request should be as follows:  
+**feat: add log-in page** (Title)  
+(Description) Short summary of changes that were made and why(Description) 
+* Short bulleted list of changes for team members to be aware of(Changes) 
+
+
 
