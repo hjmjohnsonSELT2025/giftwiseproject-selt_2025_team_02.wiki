@@ -26,6 +26,14 @@ Pull request should be as follows:
 **type: change title** (Title)  
 Short summary of changes that were made and why(Description) 
 * Short bulleted list of changes for team members to be aware of(Changes) 
+An example of this could be:  
+**feat: added log-in**
+Log-in feature added to application with username, password, and submit button. This feature allows users already present in the system to log in by entering their username and password into the dedicated fields and then hitting the submit button. Once logged in users will be brought to the home page of the application.
+* Added login.html page
+* Added username and password text fields
+* Added submit button
+* Updated database with logged in users
+
 
 
 
