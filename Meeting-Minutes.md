@@ -44,4 +44,10 @@ Next meeting is 11/18/2025
 * Discussing new stories and requirements
 Next meeting is 11/20/2025
 
+# 2025-11-20 Teams Virtual Meeting
+## Attended by
+* Discussed new commit and pr formats
+* Discussed workload for break
+Next meeting is ???
+
 
