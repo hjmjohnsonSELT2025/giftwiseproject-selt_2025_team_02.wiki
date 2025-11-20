@@ -45,9 +45,10 @@ Next meeting is 11/18/2025
 Next meeting is 11/20/2025
 
 # 2025-11-20 Teams Virtual Meeting
-## Attended by
+## Attended by Ella, Josh, Nancy, Brandon, and Sara
 * Discussed new commit and pr formats
 * Discussed workload for break
-Next meeting is ???
+* Talked about adding in PR templates
+Next meeting is 11/25/2025 
 
 
