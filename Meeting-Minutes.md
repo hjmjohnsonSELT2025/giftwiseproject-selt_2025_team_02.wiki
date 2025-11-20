@@ -35,6 +35,7 @@ Actionable items: Get some code written that address the user stories we designe
 * Nancy and Josh are going to work on implementing the adding Gift and adding Wishlist features
 * Sara is going to implement Cucumber acceptance tests
 * Ella will implement Gift Recipient/ Gift Giver with the help of Sara
+
 Next meeting is 11/18/2025
 
 # 2025-11-18 Teams Virtual Meeting
@@ -42,6 +43,7 @@ Next meeting is 11/18/2025
 * Reflect on initial feedback from Cavan and discuss what can be improved for next sprint
 * Assign stories for this sprint from product backlog
 * Discussing new stories and requirements
+
 Next meeting is 11/20/2025
 
 # 2025-11-20 Teams Virtual Meeting
@@ -49,6 +51,7 @@ Next meeting is 11/20/2025
 * Discussed new commit and pr formats
 * Discussed workload for break
 * Talked about adding in PR templates  
+
 Next meeting is 11/25/2025 
 
 
