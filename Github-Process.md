@@ -10,6 +10,7 @@ The main branch of the repository should always contain a working application fo
 Branch naming should be as follows:
 * feature/feature-name
 * test/test-name
+* style/style-name
 * fix/fix-name
 * extra/extra-task-name
 ## Commit Messages
