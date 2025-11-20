@@ -22,7 +22,7 @@ If a team member wants to begin working on the application, they should create a
 **Some examples of this:**
 * 'feature/log-in'
 * 'test/log-in-testing'
-* 'fix/log-in-button'
+* 'fix/log-in-format'
 ## Commit Messages
 Team members should practice making commits often when parts of the code are changed, so they are able to revert changes if needed.  
 
