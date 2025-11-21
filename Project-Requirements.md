@@ -59,25 +59,127 @@ I want to be able to sign up using Google credentials,
 
 So that I can successfully create an account.
 ### 2. Sucessful Sign-In
+As a returning GiftWise user,
+
+I want sign in with my credentials,
+
+So that I can access my personal homepage after signing in.
 ### 3. Unsuccessful Sign-In
+As a user,
+
+I want to see an error when I enter the wrong password,
+
+So that I know to retry entering my password or reset it.
 ### 4. Profile Editing
+As a GiftWise user,
+
+I want to update my profile information (age, hobbies, likes, dislikes),
+
+So that gift suggestions for me become more personalized.
 ### 5. Stay Logged In
+As a GiftWise app user,
+
+I want my logged in session to persist until I log out,
+
+So that I don't have to repeatedly log in.
 ### 6. Password Hash Storage
+As the GiftWise app,
+
+I want to hash stored passwords
+
+So that user credentials are secure.
 ### 7. Add Friend
+As a user,
+
+I want add a friend or gift recipient with details (name, age, likes, dislikes, etc.),
+
+So that I can get gift suggestions and track gifts for them.
 ### 8. Edit Friend
+As a user,
+
+I want to update a friend's profile with preference changes,
+
+So that gift suggestions are more accurate.
 ### 9. Delete Friend
+As a user
+
+I want delete a friend or gift recipient,
+
+So that my friends list is up to date.
 ### 10. Assign Person to Event
+As a user,
+
+I want to assign a friend or gift recipient to an event,
+
+So that I can plan gift buying for the event.
 ### 11. Hide Gifts
+As a gift giver,
+
+I want to hide gift ideas from friends and recipients,
+
+So that they don't know the gifts they are receiving.
 ### 12. Create Event
+As a gift giver,
+
+I want to create an event with details,
+
+So that I can plan gifts for the event.
 ### 13. Delete Event
+As a gift giver,
+
+I want to delete an event,
+**And automatically remove them from my calendar or schedule,"
+
+So that my calendar and schedule do not show events that I do not want to plan for.
 ### 14. Edit Event
-### 15. View Event
+As a user,
+
+I want to edit event details,
+
+So that I can better plan gifts for events.
+### 15. View Events
+As a gift giver,
+
+I want to view my upcoming events for this week,
+
+So that I can prioritize which events to get gifts for sooner.
 ### 16. Add Gift
+As a gift giver,
+
+I want to assign a gift idea and details specific to a friend or recipient
+
+So that I can compare ideas and purchase gifts for that person.
 ### 17. Rank Gifts
+As a gift giver,
+
+I want to rank gift ideas specific to a particular recipient,
+
+So that I can compare gift ideas.
 ### 18. View Gift History
+As a gift giver,
+
+I want see what gifts I've already gotten a friend or recipient,
+
+So that I don't get them the same gift again.
 ### 19. Identify Bad Gift Ideas
+As a gift giver,
+
+I want to mark bad gift ideas as bad,
+And not be suggested bad gift ideas again,
+
+So that I get better ideas of how to give my gifts.
 ### 20. Add Event Collaborators
+As a gift giver,
+
+I want invite other GiftWise users to collab on an event,
+
+So that we can coordinate gift giving.
 ### 21. Event Reminder
+As a gift giver,
+
+I want to receive an event reminder at least a week before the event,
+
+So that I can get gifts in time before the event.
 ### 22. Set Event Budget
 ### 23. Set Personal Budget
 ### 24. Over Budget Warning
