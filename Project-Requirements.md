@@ -1,4 +1,13 @@
 # Project Requirements
+For this project, our team was presented with a list of requirements from the user for the Gift Wise app. Using these requirements, our team came up with user stories to fit each requirement. These user stories were then assigned to team members throughout the development process to ensure all requirements got implemented. Below you will find an overview of the requirements presented to our team, the user stories we created, and how they worked together to make our final product.
+
+## Given Requirements
+* Requirement 1
+* Requirement 2
+
+## User Stories
+* User Story 1
+* User Story 2 
 
 ## Requirement Traceability Matrix
 
