@@ -7,7 +7,7 @@ Overall summary of what we accomplished and struggled with this sprint, what we 
 * The team accomplished
 ## Problems & Actions
 We faced some problems when implementing sprint 2:
-* Problems we faced
+* Problems we faced  
 But, we were able to overcome them:
 * Actions
 ## Diagrams
