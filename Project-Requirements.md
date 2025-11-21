@@ -290,32 +290,32 @@ So that I know whether my actions succeeded or not.
 
 | Requirement ID | Requirement | User Story ID(s) | User Story(ies) |
 |---|---|---|---|
-| A   | User Authentication & Account Management | 1, 2, 3, 4, 5, 6, 36, 37, 38 | 1 – Successful Sign-up with Third-Party authentication;<br>2 – Sucessful Sign-In;<br>3 – Unsuccessful Sign-In;<br>4 – Profile Editing;<br>5 – Stay Logged In;<br>6 – Password Hash Storage;<br>36 – Log Out Safely;<br>37 – Homepage Landing;<br>38 – Success & Error Messages for Log-In |
-| A.a | Implement a login/logout and signup screen | 1, 2, 3, 36, 37, 38 | 1 – Successful Sign-up with Third-Party authentication;<br>2 – Sucessful Sign-In;<br>3 – Unsuccessful Sign-In;<br>36 – Log Out Safely;<br>37 – Homepage Landing;<br>38 – Success & Error Messages for Log-In |
+| A   | User Authentication & Account Management | — |see below |
+| A.a | Implement a login/logout and signup screen | 1, 2, 3, 36, 37 | 1 – Successful Sign-up with Third-Party authentication;<br>2 – Sucessful Sign-In;<br>3 – Unsuccessful Sign-In;<br>36 – Log Out Safely;<br>37 – Homepage Landing; |
 | A.b | Each user must have an account with saved information about the user who owns each account | 1, 2, 4 | 1 – Successful Sign-up with Third-Party authentication;<br>2 – Sucessful Sign-In;<br>4 – Profile Editing;|
-| A.c | Implement features such as session management, password hashing, and profile customization | 4, 5, 6, 36,  | 4 – Profile Editing;<br>5 – Stay Logged In;<br>6 – Password Hash Storage;<br>36 – Log Out Safely|
-| B   | Recipients | 7, 8, 9, 16, 17, 18, 19, 27| 7 – Add Friend;<br>8 – Edit Friend;<br>9 – Delete Friend;<br>16 – Add Gift;<br>17 – Rank Gifts;<br>18 – View Gift History;<br>19 – Identify Bad Gift Ideas;<br>27 – Anonymous Gift Giving; |
-| B.a | Create persistent recipient information including details needed for gift suggestions (name, age, occupation, hobbies, likes, dislikes, etc.) | 7, 8, 9 | 7 – Add Friend;<br>8 – Edit Friend;<br>9 – Delete Friend |
-| C   | Events | 10, 12, 13, 14, 15, 20, 21, 31 | 10 – Assign Person to Event;<br>12 – Create Event;<br>13 – Delete Event;<br>14 – Edit Event;<br>15 – View Events;<br>20 – Add Event Collaborators;<br>21 – Event Reminder;<br>31 – Home Page: Show Calendar |
-| C.a | Create events (e.g., name, length, location, visibility, date, theme) | 12, 13, 14, 15, 31 | 12 – Create Event;<br>13 – Delete Event;<br>14 – Edit Event;<br>15 – View Events;<br>31 – Home Page: Show Calendar |
+| A.c | Implement features such as session management, password hashing, and profile customization | 4, 5, 6, 36 | 4 – Profile Editing;<br>5 – Stay Logged In;<br>6 – Password Hash Storage;<br>36 – Log Out Safely|
+| B   | Recipients | —| see below|
+| B.a | Create persistent recipient information including details needed for gift suggestions (name, age, occupation, hobbies, likes, dislikes, etc.) | 7, 8, 9, 16, 17, 18, | 7 – Add Friend;<br>8 – Edit Friend;<br>9 – Delete Friend;<br>16 – Add Gift;<br>17 – Rank Gifts;<br>18 – View Gift History;  |
+| C   | Events | — | see below |
+| C.a | Create events (e.g., name, length, location, visibility, date, theme) | 12, 13, 14, 15 | 12 – Create Event;<br>13 – Delete Event;<br>14 – Edit Event;<br>15 – View Events; |
 | C.b | Allow recipients to be assigned to events and gift givers to confirm gift purchases | 10, 20, 26 | 10 – Assign Person to Event;<br>20 – Add Event Collaborators;<br>26 – Purchase Confirmation;|
 | C.c | Hide gift ideas from recipients |  27 | <br>27 – Anonymous Gift Giving |
-| D   | Recipient/Event Gift Ideas & Purchase Tracking | 16, 17, 18, 19, 26, 27, 30, 33, 34, 35 | 16 – Add Gift;<br>17 – Rank Gifts;<br>18 – View Gift History;<br>19 – Identify Bad Gift Ideas;<br>26 – Purchase Confirmation;<br>27 – Anonymous Gift Giving;<br>30 – AI Doesn't Suggest Duplicates;<br>33 – AI Doesn't Suggest Bad Gifts;<br>34 – Gift Status;<br>35 – Unwish a Gift |
+| D   | Recipient/Event Gift Ideas & Purchase Tracking | — | see below |
 | D.a | Provide items/workflow tasks for managing gift giving | 16, 17, 18, 19, 26, 27, 34, 35 | 16 – Add Gift;<br>17 – Rank Gifts;<br>18 – View Gift History;<br>19 – Identify Bad Gift Ideas;<br>26 – Purchase Confirmation;<br>27 – Anonymous Gift Giving;<br>34 – Gift Status;<br>35 – Unwish a Gift |
-| D.b | For recipients, maintain a backlog of ideas (titles, notes, URLs) | 16, 17, 18, 35 | 16 – Add Gift;<br>17 – Rank Gifts;<br>18 – View Gift History;<br>35 – Unwish a Gift |
-| D.c | Mark idea status (idea, backlogged, purchased, delivered, wrapped, liked) | 18, 19, 26, 34, 35 | 18 – View Gift History;<br>19 – Identify Bad Gift Ideas;<br>26 – Purchase Confirmation;<br>34 – Gift Status;<br>35 – Unwish a Gift |
+| D.b | For recipients, maintain a backlog of ideas (titles, notes, URLs) | —| (No user story implemented yet) |
+| D.c | Mark idea status (idea, backlogged, purchased, delivered, wrapped, liked) | —| (No user story implemented yet) |
 | D.d | Support budget guardrails | 22, 23, 24, 25, 32 | 22 – Set Event Budget;<br>23 – Set Personal Budget;<br>24 – Over Budget Warning;<br>25 – Budget Deduction;<br>32 – Home Page: Budget Overview |
-| E   | Gift Suggestions | 28, 29, 30, 33, 18, 19 | 28 – Get AI Suggestions;<br>29 – AI Uses Profile & Event Info;<br>30 – AI Doesn't Suggest Duplicates;<br>33 – AI Doesn't Suggest Bad Gifts;<br>18 – View Gift History;<br>19 – Identify Bad Gift Ideas |
+| E   | Gift Suggestions | —| see below |
 | E.a | Develop a method for suggesting gifts for individuals (e.g., using generative AI) | 28 | 28 – Get AI Suggestions |
 | E.b | Base suggestions on event context (location, time of year, significance) and user preferences/backgrounds | 29 | 29 – AI Uses Profile & Event Info |
-| E.c | Provide a certain number of suggestions per request | 28 | 28 – Get AI Suggestions |
-| E.d | Cache gift suggestions | 18, 19, 30, 33 | 18 – View Gift History;<br>19 – Identify Bad Gift Ideas;<br>30 – AI Doesn't Suggest Duplicates;<br>33 – AI Doesn't Suggest Bad Gifts |
-| F   | Notifications & Reminders | 21, 24 | 21 – Event Reminder;<br>24 – Over Budget Warning |
-| F.a | Implement an email or notification system | 21, 24 | 21 – Event Reminder;<br>24 – Over Budget Warning |
-| G   | Collaborations | 20, 27 | 20 – Add Event Collaborators;<br>27 – Anonymous Gift Giving |
-| G.a | Support comment threads for events or recipient ideas | - | (No user story implemented yet) |
+| E.c | Provide a certain number of suggestions per request | — | (No user story implemented yet) |
+| E.d | Cache gift suggestions | — | (No user story implemented yet) |
+| F   | Notifications & Reminders | — | see below |
+| F.a | Implement an email or notification system | —| (No user story implemented yet) |
+| G   | Collaborations | — | see below |
+| G.a | Support comment threads for events or recipient ideas | 20?? | (No user story implemented yet) |
 | G.b | Enforce visibility rules so recipients can’t see their own gifts | 27 | <br>27 – Anonymous Gift Giving |
-| H   | Potential Advanced Features |  22, 23, 24, 25, 27, 31, 32, 21 | <br>22 – Set Event Budget;<br>23 – Set Personal Budget;<br>24 – Over Budget Warning;<br>25 – Budget Deduction;<br>27 – Anonymous Gift Giving;<br>31 – Home Page: Show Calendar;<br>32 – Home Page: Budget Overview;<br>21 – Event Reminder |
+| H   | Potential Advanced Features | —  | see below |
 | H.a | Optimal item pricing: determine the cheapest method of purchasing a gift | — | (No user story implemented yet) |
 | H.b | User communication: implement direct messaging between users | — | (No user story implemented yet) |
 | H.c | Wish lists: users can add items to wish lists that are viewable by gift givers | - | (No user story implemented yet) |
