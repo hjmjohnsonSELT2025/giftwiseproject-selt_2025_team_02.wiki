@@ -181,23 +181,110 @@ I want to receive an event reminder at least a week before the event,
 
 So that I can get gifts in time before the event.
 ### 22. Set Event Budget
-### 23. Set Personal Budget
-### 24. Over Budget Warning
-### 25. Budget Deduction
-### 26. Purchase Confirmation
-### 27. Anonymous Gift Giving
-### 28. Get AI Suggestions
-### 29. AI Uses Profile & Event Info
-### 30. AI Doesn't Suggest Duplicates
-### 31. Home Page: Show Calendar
-### 32. Home Page: Budget Overview
-### 33. AI Doesn't Suggest Bad Gifts
-### 34. Gift Status
-### 35. Unwish a Gift
-### 36. Log Out Safely
-### 37. Homepage Landing
-### 38. Success & Error Messages for Log-In
+As a gift giver,
 
+I want to set a total budget specific to an event,
+
+So that I can stay within my personal budget.
+### 23. Set Personal Budget
+As a gift giver,
+
+I want set a total gifts budget for myself,
+
+So that I stay within my budget.
+### 24. Over Budget Warning
+As a gift giver,
+
+I want to receive a warning when I exceed my budget,
+
+So that I can change my purchasing to be within budget.
+### 25. Budget Deduction
+As a gift giver,
+
+When I wishlist or purchase gifts,
+I want my personal gift budget and event-specific budgets to be automatically deducted,
+
+So that my remaining budget is accurate.
+### 26. Purchase Confirmation
+As a gift giver,
+
+I want to mark a gift idea as purchased when I purchase it,
+
+So that I know it has been purchased.
+### 27. Anonymous Gift Giving
+As a gift giver,
+
+I want to purchase a gift anonymously for a gift recipient,
+
+So that they don't know who got them the gift.
+### 28. Get AI Suggestions
+As a gift giver,
+
+I want to request gift ideas from an LLM,
+
+So that I can have more gift ideas.
+### 29. AI Uses Profile & Event Info
+As a gift giver,
+
+When I request gift suggestions,
+I want to see gift suggestions relevant to the gift recipient's profile and event,
+
+So that it gives me more relevant gift ideas.
+### 30. AI Doesn't Suggest Duplicates
+As a gift giver,
+
+I want to see no gift suggestions that were already purchased,
+
+So that I don't receive duplicate gift ideas.
+### 31. Home Page: Show Calendar
+As a gift giver,
+
+I want to see this month's calendar on the home page,
+And the calendar has events in it
+
+So that I know what events are coming up .
+### 32. Home Page: Budget Overview
+As a gift giver,
+
+I want to see a pie chart with my budget information,
+
+So that I can see my budget.
+### 33. AI Doesn't Suggest Bad Gifts
+As a gift giver,
+
+I want to see no gift suggestions that were marked bad,
+
+So that I don't receive bad gift ideas
+### 34. Gift Status
+As a gift giver,
+
+I want to mark the status of a gift as: no status, wishlisted, ordered, arrived, prepared, gifted,
+
+So that I plan my gifts.
+### 35. Unwish a Gift
+As a a gift giver,
+
+I want to be able to remove a gift from a person's Wishlist,
+
+So that I can remove unwanted gifts.
+### 36. Log Out Safely
+As a logged-in user,
+
+I want log out safely,
+
+So that my session is cleared and no one else can access my account from this browser.
+### 37. Homepage Landing
+As a user,
+
+I want see my own homepage after logging in,
+
+So that I know I'm successfully authenticated and can use Giftwise.
+### 38. Success & Error Messages for Log-In
+As a user,
+
+I want to see clear success or error messages,
+
+So that I know whether my actions succeeded or not.
 
 ## Requirement Traceability Matrix
 
