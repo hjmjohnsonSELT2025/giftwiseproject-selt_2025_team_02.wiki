@@ -52,6 +52,7 @@ view by gift givers
 recipient level, as well as deliver timely reminders and digests.
 
 ## User Stories
+These are the user stories our team created:  
 ### 1. Successful Sign-up with Third-Party authentication  
 As a gift giver (user),
 
