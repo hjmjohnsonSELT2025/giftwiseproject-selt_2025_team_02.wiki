@@ -52,44 +52,49 @@ view by gift givers
 recipient level, as well as deliver timely reminders and digests.
 
 ## User Stories
-1. Successful Sign-up with Third-Party authentication
-2. Sucessful Sign-In
-3. Unsuccessful Sign-In
-4. Profile Editing
-5. Stay Logged In
-6. Password Hash Storage
-7. Add Friend
-8. Edit Friend
-9. Delete Friend
-10. Assign Person to Event
-11. Hide Gifts
-12. Create Event
-13. Delete Event
-14. Edit Event
-15. View Event
-16. Add Gift
-17. Rank Gifts
-18. View Gift History
-19. Identify Bad Gift Ideas
-20. Add Event Collaborators
-21. Event Reminder
-22. Set Event Budget
-23. Set Personal Budget
-24. Over Budget Warning
-25. Budget Deduction
-26. Purchase Confirmation
-27. Anonymous Gift Giving
-28. Get AI Suggestions
-29. AI Uses Profile & Event Info
-30. AI Doesn't Suggest Duplicates
-31. Home Page: Show Calendar
-32. Home Page: Budget Overview
-33. AI Doesn't Suggest Bad Gifts
-34. Gift Status
-35. Unwish a Gift
-36. Log Out Safely
-37. Homepage Landing
-38. Success & Error Messages for Log-In
+### 1. Successful Sign-up with Third-Party authentication  
+As a gift giver (user),
+
+I want to be able to sign up using Google credentials,
+
+So that I can successfully create an account.
+### 2. Sucessful Sign-In
+### 3. Unsuccessful Sign-In
+### 4. Profile Editing
+### 5. Stay Logged In
+### 6. Password Hash Storage
+### 7. Add Friend
+### 8. Edit Friend
+### 9. Delete Friend
+### 10. Assign Person to Event
+### 11. Hide Gifts
+### 12. Create Event
+### 13. Delete Event
+### 14. Edit Event
+### 15. View Event
+### 16. Add Gift
+### 17. Rank Gifts
+### 18. View Gift History
+### 19. Identify Bad Gift Ideas
+### 20. Add Event Collaborators
+### 21. Event Reminder
+### 22. Set Event Budget
+### 23. Set Personal Budget
+### 24. Over Budget Warning
+### 25. Budget Deduction
+### 26. Purchase Confirmation
+### 27. Anonymous Gift Giving
+### 28. Get AI Suggestions
+### 29. AI Uses Profile & Event Info
+### 30. AI Doesn't Suggest Duplicates
+### 31. Home Page: Show Calendar
+### 32. Home Page: Budget Overview
+### 33. AI Doesn't Suggest Bad Gifts
+### 34. Gift Status
+### 35. Unwish a Gift
+### 36. Log Out Safely
+### 37. Homepage Landing
+### 38. Success & Error Messages for Log-In
 
 
 ## Requirement Traceability Matrix
