@@ -9,6 +9,7 @@ Below you will find a list of pages describing our teams journey developing this
 * **Project Requirements** shares the requirements given to our team by the user and the user stories we created
 * **Github Process** explains the guidelines and rules our team followed when using github to collaborate on this application
 * **Sprint 1 Summary** explains our groups progress during the first sprint.
+* **Sprint 2 Summary** describes our groups development during the second sprint.
 
 ### Links
 
@@ -17,6 +18,7 @@ Below you will find a list of pages describing our teams journey developing this
 * [Project Requirements](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Project-Requirements)
 * [Github Process](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Github-Process)
 * [Sprint 1 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/SPRINT1Summary)
+* [Sprint 2 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Sprint-2-Summary)
 
 ## Developers
 
