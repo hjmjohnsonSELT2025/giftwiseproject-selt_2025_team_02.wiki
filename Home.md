@@ -6,6 +6,7 @@ This app was developed in Ruby using a TDD and BDD approach through 3 different 
 Below you will find a list of pages describing our teams journey developing this application. 
 * **Meeting Minutes** are a record of things discussed at our bi-weekly meetings 
 * **Project Summary** contains an overall summary and goal our team had for this application 
+* **Project Requirements** shares the requirements given to our team by the user and the user stories we created
 * **Github Process** explains the guidelines and rules our team followed when using github to collaborate on this application
 * **Sprint 1 Summary** explains our groups progress during the first sprint.
 
@@ -13,6 +14,7 @@ Below you will find a list of pages describing our teams journey developing this
 
 * [Meeting Minutes](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Meeting-Minutes)
 * [Project Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/ProjectSummary)
+* [Project Requirements](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Project-Requirements)
 * [Github Process](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Github-Process)
 * [Sprint 1 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/SPRINT1Summary)
 
