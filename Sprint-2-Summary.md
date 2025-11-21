@@ -6,9 +6,9 @@ Overall summary of what we accomplished and struggled with this sprint, what we 
 * List of User Stories
 * The team accomplished
 ## Problems & Actions
-We faced some problems when implementing sprint 2:
+### We faced some problems when implementing sprint 2:
 * Problems we faced  
-But, we were able to overcome them:
+### But, we were able to overcome them:
 * Actions
 ## Diagrams
 Can delete or add any sections
