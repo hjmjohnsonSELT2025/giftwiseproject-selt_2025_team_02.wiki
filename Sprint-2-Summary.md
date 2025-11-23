@@ -12,7 +12,8 @@ Overall summary of what we accomplished and struggled with this sprint, what we 
 * Actions
 ## Diagrams
 * Giftwise Main Flow UML diagram as of Sprint 2 (with pending User signup and Google Oauth functionality)
-![2025 11 22_Giftwise_Main_Flow_with_Google_Oauth](https://github.com/user-attachments/assets/681469cf-68ee-4439-abfc-510c043df959)
+[![2025 11 22_Giftwise_Main_Flow_with_Google_Oauth](https://github.com/user-attachments/assets/681469cf-68ee-4439-abfc-510c043df959)](https://github.com/user-attachments/assets/681469cf-68ee-4439-abfc-510c043df959)
+
 
 
 
