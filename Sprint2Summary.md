@@ -30,4 +30,3 @@ Next sprint, we plan to focus more on polishing the UI and UX and making the nav
 * Giftwise Main Flow UML diagram as of Sprint 2 (click image to enlarge)
 [![2025 11 24_Giftwise_Main_Flow_with_Google_Oauth](https://github.com/user-attachments/assets/b2bae980-9735-4669-9ad8-1abe20125c4e)](https://github.com/user-attachments/assets/b2bae980-9735-4669-9ad8-1abe20125c4e)
 
-Can delete or add any sections
