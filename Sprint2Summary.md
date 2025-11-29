@@ -26,6 +26,10 @@ Next sprint, we plan to focus more on polishing the UI and UX and making the nav
 * Set Personal Budget (US23)
 * Add Offers for a Gift [US69](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/69)
 
+## Problems encountered and future action
+* The user navigation for our app has become nested, we aim to refactor in next sprint to make it more centralized and user friendly
+* We believe this is because we are not spending enough time talking about where certain functionality should happen in our app, and what is connected. 
+* We will solve this by drawing more LoFi sketches out and planning some refactoring of the database
 
 ## Diagrams
 * Giftwise Main Flow UML diagram as of Sprint 2 (click image to enlarge)
