@@ -31,5 +31,5 @@ Below you will find a list of pages describing our teams journey developing this
 ## Extra Resources
 
 * [Project Repository](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02)
-* [Hosted Heroku URL(Updated 11/28 @ 8:34 PM)](https://giftwise-selt-2025-team-02-d4e9a6b441d7.herokuapp.com/)
+* [Hosted Heroku URL (Updated 11/28 @ 8:34 PM)](https://giftwise-selt-2025-team-02-d4e9a6b441d7.herokuapp.com/)
 
