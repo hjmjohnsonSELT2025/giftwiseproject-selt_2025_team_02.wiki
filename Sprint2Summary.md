@@ -6,8 +6,6 @@ This sprint focused on making sure the all the basic features of the application
 
 A big milestone we accomplished, was adding AI questions to our app. The system now asks the user a series of questions about each recipient and uses those responses to determine their likes and dislikes. We also implemented an `EventRecipientBudget` model that tracks how much is budgeted and spent for each recipient at each event, tied together with the event’s total budget. Together, these features make the app feel much closer to the “real” Giftwise vision our team was initially aiming for.
 
-We did run into several challenges, especially around wiring up all the relationships between users, events, recipients, gifts, and budgets, and making sure the AI flow was stable. We also had to work through some migration and database issues as the schema started to grow. However, we were able to get everything to a working state by the end of the sprint.
-
 Next sprint, we plan to focus more on polishing the UI and UX and making the navigation between events, recipients, and gifts smoother. We also want to improve validation by adding more tests around the new models and controllers. We wish we could have done more styling and testing this sprint, but getting the core models and flows in place took priority.
 
 ## User Stories Accomplished
