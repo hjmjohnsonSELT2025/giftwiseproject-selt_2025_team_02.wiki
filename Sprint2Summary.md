@@ -24,6 +24,7 @@ Next sprint, we plan to focus more on polishing the UI and UX and making the nav
 * AD Doesn't Suggest Bad Gifts (US33)
 * AI Saves Previous Suggestions (US30)
 * Set Personal Budget (US23)
+* Add Offers for a Gift [US69](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/69)
 
 
 ## Diagrams
