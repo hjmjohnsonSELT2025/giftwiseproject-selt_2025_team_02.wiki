@@ -5,35 +5,35 @@ For this project, our team was presented with a list of requirements from the us
 These are the requirements that were given to us by the user:
 
 ### A. User Authentication and Account Management  
-   - [ ] Implement a login/logout and signup screen.
+   - [x] Implement a login/logout and signup screen.
    - [ ] Each user must have an account with saved information about the user
 who owns each account. The user’s information should include items
 that would be important for an LLM to suggest appropriate gifts from this
 user (I.e., account owner’s name, age, occupation, hobbies, likes,
 dislikes).
-   - [ ] Consider implementing features such as session management, password hashing, and profile customization.  
+   - [x] Consider implementing features such as session management, password hashing, and profile customization.  
 ### B. Recipients  
   - [ ] Create persistent recipient information that includes details important
 for an LLM to suggest suitable gifts to this user. (recipient’s name, age,
 occupation, hobbies, likes, dislikes, etc).  
 ### C. Events  
-  - [ ] Create events (for example, a subset or superset of name, length,
+  - [x] Create events (for example, a subset or superset of name, length,
 location, visibility, date, or theme)
-  - [ ] Recipients may be assigned to events, and gift givers can confirm gift
-purchases.
+  - [x] Recipients may be assigned to event.
+  - [ ] gift givers can confirm gift purchases.
   - [ ] Hide gift ideas from recipients    
 ### D. Recipient/Event Items Gift Ideas & Purchase Tracking
-  - [ ] Items for managing gift giving should include workflow tasks For
+  - Items for managing gift giving should include workflow tasks For
 example, some potential ideas are:
     - [ ] For recipients, maintain a backlog of ideas (titles, notes, URLs)
     - [ ] Mark idea status (idea, backlogged, purchased, delivered, wrapped,
 liked)
     - [ ] Budget guardrails  
 ### E. Gift Suggestions
-  - [ ] Develop a method for suggesting gifts for individuals. It could be done
+  - [x] Develop a method for suggesting gifts for individuals. It could be done
 using generative AI.
   - [ ] Suggestions can be based on:
-    - [ ]  Event context (e.g., location, time of year, significance).
+    - [ ] Event context (e.g., location, time of year, significance).
     - [ ] User preferences or backgrounds.
   - [ ] Provide a certain number of suggestions
   - [ ] Cache suggestions  
