@@ -54,4 +54,11 @@ Next meeting is 11/20/2025
 
 Next meeting is 11/25/2025 
 
+# 2025-12-02 In Person Meeting
+## Attended by Ella, Josh, Nancy
+* Discussed...
+
+Next meeting is 12/04/2025 
+
+
 
