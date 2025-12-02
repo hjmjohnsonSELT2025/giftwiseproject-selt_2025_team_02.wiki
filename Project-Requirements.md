@@ -5,51 +5,53 @@ For this project, our team was presented with a list of requirements from the us
 These are the requirements that were given to us by the user:
 
 ### A. User Authentication and Account Management  
-   * Implement a login/logout and signup screen.
-   * Each user must have an account with saved information about the user
+   - [ ] Implement a login/logout and signup screen.
+   - [ ] Each user must have an account with saved information about the user
 who owns each account. The user’s information should include items
 that would be important for an LLM to suggest appropriate gifts from this
 user (I.e., account owner’s name, age, occupation, hobbies, likes,
 dislikes).
-   * Consider implementing features such as session management, password hashing, and profile customization.  
+   - [ ] Consider implementing features such as session management, password hashing, and profile customization.  
 ### B. Recipients  
-  * Create persistent recipient information that includes details important
+  - [ ] Create persistent recipient information that includes details important
 for an LLM to suggest suitable gifts to this user. (recipient’s name, age,
 occupation, hobbies, likes, dislikes, etc).  
 ### C. Events  
-  * Create events (for example, a subset or superset of name, length,
+  - [ ] Create events (for example, a subset or superset of name, length,
 location, visibility, date, or theme)
-  * Recipients may be assigned to events, and gift givers can confirm gift
+  - [ ] Recipients may be assigned to events, and gift givers can confirm gift
 purchases.
-  * Hide gift ideas from recipients    
+  - [ ] Hide gift ideas from recipients    
 ### D. Recipient/Event Items Gift Ideas & Purchase Tracking
-  * Items for managing gift giving should include workflow tasks For
+  - [ ] Items for managing gift giving should include workflow tasks For
 example, some potential ideas are:
-    * For recipients, maintain a backlog of ideas (titles, notes, URLs)
-    * Mark idea status (idea, backlogged, purchased, delivered, wrapped,
+    - [ ] For recipients, maintain a backlog of ideas (titles, notes, URLs)
+    - [ ] Mark idea status (idea, backlogged, purchased, delivered, wrapped,
 liked)
-    * Budget guardrails  
+    - [ ] Budget guardrails  
 ### E. Gift Suggestions
-  * Develop a method for suggesting gifts for individuals. It could be done
+  - [ ] Develop a method for suggesting gifts for individuals. It could be done
 using generative AI.
-  * Suggestions can be based on:
-    *  Event context (e.g., location, time of year, significance).
-    * User preferences or backgrounds.
-  * Provide a certain number of suggestions
-  * Cache suggestions  
+  - [ ] Suggestions can be based on:
+    - [ ]  Event context (e.g., location, time of year, significance).
+    - [ ] User preferences or backgrounds.
+  - [ ] Provide a certain number of suggestions
+  - [ ] Cache suggestions  
 ### F. Notifications & Reminders
-  * Email or notification system  
+  - [ ] Email or notification system  
 ### G. Collaborations
-  * Comment threads for events or recipient ideas
-  * Visibility rules so recipients can’t see their gift  
+  - [ ] Comment threads for events or recipient ideas
+  - [ ] Visibility rules so recipients can’t see their gift  
 ### H. Potential Advanced Features
-  * Optimal Item Pricing: Implement a system to determine the cheapest
+  - [ ] Optimal Item Pricing: Implement a system to determine the cheapest
 method of purchasing a gift
-  * User Communication: Implement a method of user direct messaging
-  * Wish lists: Users can add items to their wish lists that are available to
+  - [ ] User Communication: Implement a method of user direct messaging
+  - [ ] Wish lists: Users can add items to their wish lists that are available to
 view by gift givers
-  * The application should be able to maintain budgets at the event and
+  - [ ] The application should be able to maintain budgets at the event and
 recipient level, as well as deliver timely reminders and digests.
+
+
 
 ## User Stories
 These are the user stories our team created:  
