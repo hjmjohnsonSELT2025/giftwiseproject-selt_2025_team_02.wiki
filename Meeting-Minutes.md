@@ -55,8 +55,11 @@ Next meeting is 11/20/2025
 Next meeting is 11/25/2025 
 
 # 2025-12-02 In Person Meeting
-## Attended by Ella, Josh, Nancy
-* Discussed...
+## Attended by Ella, Josh, Nancy, Brandon, and Sara
+* Discussed bugs involving Heroku deployment
+* Went through requirements list and identified what we still need to implement
+* Discussed front end more, the difference between yield and render
+* we decided to use partials instead of navigating to a new view after clicking a link
 
 Next meeting is 12/04/2025 
 
