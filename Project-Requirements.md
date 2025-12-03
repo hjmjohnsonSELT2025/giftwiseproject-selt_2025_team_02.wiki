@@ -12,6 +12,7 @@ that would be important for an LLM to suggest appropriate gifts from this
 user (I.e., account owner’s name, age, occupation, hobbies, likes,
 dislikes).
    - [x] Consider implementing features such as session management, password hashing, and profile customization.  
+   - [] Forgot Password Feature
 ### B. Recipients  
   - [ ] Create persistent recipient information that includes details important
 for an LLM to suggest suitable gifts to this user. (recipient’s name, age,
