@@ -60,9 +60,9 @@ Next meeting is 11/25/2025
 * Went through requirements list and identified what we still need to implement
 * Discussed front end more, the difference between yield and render
 * we decided to use partials instead of navigating to a new view after clicking a link
+<img width="5185" height="2294" alt="image-min" src="https://github.com/user-attachments/assets/29f426d2-571e-4a0e-b1a0-95c85dc511b9" />
 
 Next meeting is 12/04/2025 
-![IMG_0078 (1)](https://github.com/user-attachments/assets/46e207ea-6014-4cb6-90e2-c8333418b457)
 
 
 
