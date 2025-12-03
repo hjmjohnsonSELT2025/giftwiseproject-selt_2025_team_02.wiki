@@ -58,11 +58,11 @@ Next meeting is 11/25/2025
 ## Attended by Ella, Josh, Nancy, Brandon, and Sara
 * Discussed bugs involving Heroku deployment
 * Went through requirements list and identified what we still need to implement
-![IMG_0078 (1)](https://github.com/user-attachments/assets/f8528a06-a8f0-49be-874c-192823a24d30)
 * Discussed front end more, the difference between yield and render
 * we decided to use partials instead of navigating to a new view after clicking a link
 
 Next meeting is 12/04/2025 
+![IMG_0078 (1)](https://github.com/user-attachments/assets/46e207ea-6014-4cb6-90e2-c8333418b457)
 
 
 
