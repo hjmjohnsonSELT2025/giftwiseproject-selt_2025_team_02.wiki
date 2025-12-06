@@ -63,6 +63,15 @@ Next meeting is 11/25/2025
 ![IMG_0078 (1)](https://github.com/user-attachments/assets/ec09b550-f7b0-4a0a-9779-d9bda797b918)
 Next meeting is 12/04/2025 
 
+# 2025-12-04 Teams Virtual Meeting
+## Attended by Ella, Josh, Nancy
+* Discussed Gift Status Idea
+* Went over Gift List model
+* Determined plan for final sprint
+Actionable Items: All General Requirements should be finished by 12/7/2025
+Next meeting is 12/9/2025
+
+
 
 
 
