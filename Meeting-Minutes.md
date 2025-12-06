@@ -67,9 +67,9 @@ Next meeting is 12/04/2025
 ## Attended by Ella, Josh, Nancy
 * Discussed Gift Status Idea
 * Went over Gift List model
-* Determined plan for final sprint
-Actionable Items: All General Requirements should be finished by 12/7/2025
-Next meeting is 12/9/2025
+* Determined plan for final sprint  
+Actionable Items: All General Requirements should be finished by 12/7/2025  
+Next meeting is 12/9/2025  
 
 
 
