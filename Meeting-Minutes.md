@@ -67,10 +67,17 @@ Next meeting is 12/04/2025
 ## Attended by Ella, Josh, Nancy
 * Discussed Gift Status Idea
 * Went over Gift List model
-* Determined plan for final sprint  
+* Determined plan for final sprint  * 
  
 Actionable Items: All General Requirements should be finished by 12/7/2025     
 Next meeting is 12/9/2025     
+
+# 2025-12-09 Teams Virtual Meeting
+## Attended by Sara, Josh, Nancy, Brandon
+* Went over Brandon's PR for event description textbox. We deployed to Heroku and tried to flush out the issues we have been experiencing with Heroku
+* Actionable items: troubleshoot heroku deployment at home by pushing to our own heroku app and see if we still can't click on the gift recipient 
+* Went over Nancy's AI feature, looks amazing
+* Finish core user stories and look into doing more at the front end 
 
 
 
