@@ -19,6 +19,7 @@ Below you will find a list of pages describing our teams journey developing this
 * [Github Process](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Github-Process)
 * [Sprint 1 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/SPRINT1Summary)
 * [Sprint 2 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Sprint2Summary)
+* [Sprint 3 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/wiki/Sprint3Summary)
 
 ## Developers
 
