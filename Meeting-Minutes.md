@@ -79,7 +79,13 @@ Next meeting is 12/9/2025
 * Went over Nancy's AI feature, looks amazing
 * Finish core user stories and look into doing more at the front end 
 
-
-
+# 2025-12-12 Teams Virtual Meeting
+## Attended by Ella, Sara, Josh, Nancy, Brandon
+* Went over remaining features to be implemented before the end of sprint 3
+* Went over Nancy's gift status feature for drag and dropping gifts as blocks among columns (Idea, Planned, Ordered, Received/Finished, Wrapped, Given)
+* Went over Josh's UI changes to include standard RESTful routes and redirects instead of using turbo tabs
+* Actionable items: troubleshoot gift offer table not consistently displaying → cause was missing API key in non-versioned .env file locally
+* Discussed plan to finish up testing, recording app demo
+* Next meeting: final troubleshooting, discuss presentation, finalize artifacts
 
 
