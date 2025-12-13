@@ -72,20 +72,22 @@ Next meeting is 12/04/2025
 Actionable Items: All General Requirements should be finished by 12/7/2025     
 Next meeting is 12/9/2025     
 
-# 2025-12-09 Teams Virtual Meeting
+# 2025-12-09 In Person Meeting 
 ## Attended by Sara, Josh, Nancy, Brandon
 * Went over Brandon's PR for event description textbox. We deployed to Heroku and tried to flush out the issues we have been experiencing with Heroku
 * Actionable items: troubleshoot heroku deployment at home by pushing to our own heroku app and see if we still can't click on the gift recipient 
 * Went over Nancy's AI feature, looks amazing
 * Finish core user stories and look into doing more at the front end 
 
-# 2025-12-12 Teams Virtual Meeting
-## Attended by Ella, Sara, Josh, Nancy, Brandon
-* Went over remaining features to be implemented before the end of sprint 3
-* Went over Nancy's gift status feature for drag and dropping gifts as blocks among columns (Idea, Planned, Ordered, Received/Finished, Wrapped, Given)
-* Went over Josh's UI changes to include standard RESTful routes and redirects instead of using turbo tabs
-* Actionable items: troubleshoot gift offer table not consistently displaying → cause was missing API key in non-versioned .env file locally
-* Discussed plan to finish up testing, recording app demo
-* Next meeting: final troubleshooting, discuss presentation, finalize artifacts
+# 2025-12-11 In Person Meeting'
+## Attended by Sara, Josh, Nancy, Brandon, Ella (virtual)
+* Went over Brandon's PR to improve testing
+* Ella plans to work on testing for recipient 
+* Went over Nancy's new feature of adding gift status 
+* Is it worth it to make a whole new branch and make a PR for adding testing? 
+* * Groups answer is yes, make a PR and review it yourself 
+* No clear way to tell what events belong to a person when on recipient page 
+* Next meeting: 
+
 
 
