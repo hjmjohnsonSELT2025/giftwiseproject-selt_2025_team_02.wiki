@@ -1,9 +1,10 @@
 # Sprint 3 Summary
-In Sprint 3, our group worked on ...  
+In Sprint 3, our group focused on completing the core functionality of GiftWise while improving our test coverage, AI reliability, gift offer purchase options, and overall user experience. This spring emphasized refining and preparing the app for delivery. We addressed issues from earlier sprints, expanding testing, and finalized several user-facing features that tie together recipients, events, gift lists, gift offers, and AI suggestions.
+
+Key accomplishments included enhancing AI gift suggestions with better guardrails and context, expanding recipient and event data models to support more personalization, improving navigation and UI clarity, and introducing RSpec test coverage for authentication and user flows.
 
 ## Overall Summary
-This sprint focused on ...
-
+This sprint focused on avoiding duplicate or inappropriate recommendations from the AI feature, added optional contextual data (recipient hobbies, occupations, age ranges, event details, etc.), and ensured this information is safely stored and conditionally displayed. We also improved the apps's architecture and usability by refactoring routes, standardizing RESTful flows, and simplifying navigation. RSpec tests for the user model, users controller, and sessions controller, as well as expanding cucumber scenarios, to cover new functionality and edge cases.
 
 ## User Stories Accomplished
 * Set Personal Budget [US23](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/25)
