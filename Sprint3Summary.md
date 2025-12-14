@@ -25,6 +25,7 @@ This sprint focused on ...
 * Enhance Gift Offer Feature [US121](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/121)
 * Add RSpec Tests for User Model [US122](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/122)
 * Add RSpec Tests for Users Controller [US126](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/126)
+* Add RSpec Tests for Sessions Controller [US128](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/128)
 
 
 
