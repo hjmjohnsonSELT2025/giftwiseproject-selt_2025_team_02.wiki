@@ -10,6 +10,7 @@ Below you will find a list of pages describing our teams journey developing this
 * **Github Process** explains the guidelines and rules our team followed when using github to collaborate on this application
 * **Sprint 1 Summary** explains our groups progress during the first sprint.
 * **Sprint 2 Summary** describes our groups development during the second sprint.
+* **Sprint 3 Summary** covers our team’s final development phase, focusing on feature completion, testing, bug fixes, and overall project wrap-up.
 
 ### Links
 
