@@ -23,6 +23,8 @@ This sprint focused on ...
 * Store extra event info in the database [US106](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/106)
 * Allow extra event info to be optional but limited in length [US107](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/107)
 * Enhance Gift Offer Feature [US121](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/121)
+* Add RSpec Tests for User Model [US122](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/122)
+* Add RSpec Tests for Users Controller [US126](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/126)
 
 
 
