@@ -28,13 +28,19 @@ This sprint focused on avoiding duplicate or inappropriate recommendations from 
 * Add RSpec Tests for Users Controller [US126](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/126)
 * Add RSpec Tests for Sessions Controller [US128](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/128)
 
+## Problems encountered
+* **Unhandled record lookup errors**: Users could encounter `ActiveRecord::RecordNotFound` errors when navigating to invalid URLS or attempted to access deleted records, resulting in application error pages rather than displaying an error message and graceful response.
 
+* **Controller deletion edge cases**: Deleting recipients, gift lists, or events occasionally triggered foreign key or routing errors due to missing dependent associations or outdated redirects.
 
+* **Merge conflicts affecting UI navigation**: A merge conflict unintentionally removed the overview tab, leading to broken navigation. This required a bug fix to restore a consistent app-wide gift list view.
 
+* **Database and environment inconsistencies**: Differences between local SQLite use and production PostgreSQL behavior exposed migration and constraint issues, requiring environment-specific config fixes.
 
+## Future action
+* **Collaboration feature**: The collaborators feature introduced breaking schema and model changes as "stage 1" of the collaboration feature. Several changes to the budget feature that are not fully tested were made, and need coordination to get them to a working, tested state.
 
-## Problems encountered and future action
-* ...
+* **Test coverage expansion**: Increase automated test coverage for edges cases to prevent regressions as features expand.
 
 ## Diagrams
 
