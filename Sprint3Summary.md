@@ -9,7 +9,7 @@ This sprint focused on ...
 * Set Personal Budget [US23](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/25)
 * AI Saves Previous Suggestions [US30](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/30)
 * AI uses Profile and Event Information [US31](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/31)
-* AI Doesn't Suggest Bad Gifts (US36)(https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/36)
+* AI Doesn't Suggest Bad Gifts [US36](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/36)
 * Gift Status [US37](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/37)
 * Add Offers for a Gift [US69](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/69)
 * Define Recipients More [US79](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_02/issues/79)
