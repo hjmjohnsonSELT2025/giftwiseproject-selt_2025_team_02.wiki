@@ -1,5 +1,5 @@
 # Sprint 3 Summary
-In Sprint 3, our group focused on completing the core functionality of GiftWise while improving our test coverage, AI reliability, gift offer purchase options, and overall user experience. This spring emphasized refining and preparing the app for delivery. We addressed issues from earlier sprints, expanding testing, and finalized several user-facing features that tie together recipients, events, gift lists, gift offers, and AI suggestions.
+In Sprint 3, our group focused on completing the core functionality of GiftWise while improving our test coverage, AI reliability, gift offer purchase options, UI, and overall user experience. This spring emphasized refining and preparing the app for delivery. We addressed issues from earlier sprints, expanding testing, and finalized several user-facing features that tie together recipients, events, gift lists, gift offers, and AI suggestions.
 
 Key accomplishments included enhancing AI gift suggestions with better guardrails and context, expanding recipient and event data models to support more personalization, improving navigation and UI clarity, and introducing RSpec test coverage for authentication and user flows.
 
