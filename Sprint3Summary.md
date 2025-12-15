@@ -52,6 +52,8 @@ This sprint focused on avoiding duplicate or inappropriate recommendations from 
 
 * **AI Suggestions for Specific Gift Lists**: We started with AI suggestions being in the recipient page, but during this sprint we realized they should be part of gift lists, so that they can access all the context related to the things that are associated with that gift list: event, recipient profile, etc.
 
+* **Approving or Rejecting AI Suggestions**: Eventually we would like to be able to have the user check a box next to each AI suggestion, so that it would automatically be dropped into the ideas status of a gift into a giftlist. Currently, the user has to enter in gift suggestions manually.
+
 * **Save-back for event recipients**: We wanted, once you were able to edit an event recipient, an easy way to save the changes to that copy of the upstream recipient (think merging a fork in git). This was partially implemented in the backend, but since the event recipients were effectively immutable (could not edit) the feature was never given an interface in the UI
 
 ## Diagrams
