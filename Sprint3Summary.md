@@ -41,7 +41,7 @@ This sprint focused on avoiding duplicate or inappropriate recommendations from 
 
 * **Google Oauth**: Forgetting to add the Heroku URL to google cloud console for the Google Oauth sign-in feature to work correctly.
 
-## Future action
+## Future iterations
 * **Collaboration feature**: The collaborators feature introduced breaking schema and model changes as "stage 1" of the collaboration feature. Several changes to the budget feature that are not fully tested were made, and need coordination to get them to a working, tested state.
 
 * **Test coverage expansion**: Increase automated test coverage for edges cases to prevent regressions as features expand.
