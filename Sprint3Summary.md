@@ -39,6 +39,8 @@ This sprint focused on avoiding duplicate or inappropriate recommendations from 
 
 * **GiftList objects creation**: GiftList objects were not being created when adding a recipient to an existing event via the add_recipient action. Refactored the controller logic to decouple the gift list creation from instance variables, allowing the logic to be shared between the create and add_recipient actions.
 
+* **Google Oauth**: Forgetting to add the Heroku URL to google cloud console for the Google Oauth sign-in feature to work correctly.
+
 ## Future action
 * **Collaboration feature**: The collaborators feature introduced breaking schema and model changes as "stage 1" of the collaboration feature. Several changes to the budget feature that are not fully tested were made, and need coordination to get them to a working, tested state.
 
