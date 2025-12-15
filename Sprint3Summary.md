@@ -41,10 +41,18 @@ This sprint focused on avoiding duplicate or inappropriate recommendations from 
 
 * **Google Oauth**: Forgetting to add the Heroku URL to google cloud console for the Google Oauth sign-in feature to work correctly.
 
+* **Collaboration feature**: Because we were designing the app exclusively around a single user, the switch to a collaborative app was very challenging; We had to rethink what events truly were. Events were no longer lists of recipients that users owned, but a copy of that recipient snapshotted into the event. This would be so that collaborators added to events are not able to modify other users' recipient maliciously or accidentally. This complicated things since much of our infrastructure was centered on operating on recipients instead of event recipients.
+
 ## Future iterations
-* **Collaboration feature**: The collaborators feature introduced breaking schema and model changes as "stage 1" of the collaboration feature. Several changes to the budget feature that are not fully tested were made, and need coordination to get them to a working, tested state.
+
 
 * **Test coverage expansion**: Increase automated test coverage for edges cases to prevent regressions as features expand.
+
+* ** Editing Event Recipients **: Collaborators and Users should be able to edit the event user profiles on an event. Note that this would be modifying the copy of some recipient, not the source recipient (that a user owns).
+
+* ** AI Suggestions for Specific Gift Lists **: We started with AI suggestions being in the recipient page, but during this sprint we realized they should be part of gift lists, so that they can access all the context related to the things that are associated with that gift list: event, recipient profile, etc.
+
+* ** Save-back for event recipients**: We wanted, once you were able to edit an event recipient, an easy way to save the changes to that copy of the upstream recipient (think merging a fork in git). This was partially implemented in the backend, but since the event recipients were effectively immutable (could not edit) the feature was never given an interface in the UI
 
 ## Diagrams
 
