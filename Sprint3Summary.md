@@ -48,11 +48,11 @@ This sprint focused on avoiding duplicate or inappropriate recommendations from 
 
 * **Test coverage expansion**: Increase automated test coverage for edges cases to prevent regressions as features expand.
 
-* ** Editing Event Recipients **: Collaborators and Users should be able to edit the event user profiles on an event. Note that this would be modifying the copy of some recipient, not the source recipient (that a user owns).
+* **Editing Event Recipients**: Collaborators and Users should be able to edit the event user profiles on an event. Note that this would be modifying the copy of some recipient, not the source recipient (that a user owns).
 
-* ** AI Suggestions for Specific Gift Lists **: We started with AI suggestions being in the recipient page, but during this sprint we realized they should be part of gift lists, so that they can access all the context related to the things that are associated with that gift list: event, recipient profile, etc.
+* **AI Suggestions for Specific Gift Lists**: We started with AI suggestions being in the recipient page, but during this sprint we realized they should be part of gift lists, so that they can access all the context related to the things that are associated with that gift list: event, recipient profile, etc.
 
-* ** Save-back for event recipients**: We wanted, once you were able to edit an event recipient, an easy way to save the changes to that copy of the upstream recipient (think merging a fork in git). This was partially implemented in the backend, but since the event recipients were effectively immutable (could not edit) the feature was never given an interface in the UI
+* **Save-back for event recipients**: We wanted, once you were able to edit an event recipient, an easy way to save the changes to that copy of the upstream recipient (think merging a fork in git). This was partially implemented in the backend, but since the event recipients were effectively immutable (could not edit) the feature was never given an interface in the UI
 
 ## Diagrams
 
